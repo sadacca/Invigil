@@ -1,0 +1,51 @@
+# Environment
+.env
+*.env.local
+
+# Runtime data — raw trajectory logs / usage tracking are large and per-run;
+# NFR-5 requires transcripts be retained, but that's a data-retention policy
+# decision (where/how), not "commit every run to git" — revisit once the
+# Phase 0 log store location is decided.
+data/runs/
+data/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+
+# Inspect AI eval logs (re-generated per run; keep frozen baseline logs
+# explicitly out of gitignore once Phase 0 decides which ones to commit)
+.inspect/
+logs/

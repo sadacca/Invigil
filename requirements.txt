@@ -1,0 +1,12 @@
+# Harness layer (REQUIREMENTS.md §2 — Inspect AI is the target harness dependency)
+inspect-ai
+
+# Free-tier / self-hosted model SDKs for Phase 0 agent arms.
+# Follow refract/penumbra's convention (REQUIREMENTS.md Appendix C): import these
+# lazily inside the model-layer wrapper, not at module top-level, so a missing
+# SDK for one provider doesn't block harness code that doesn't use it.
+groq
+cerebras-cloud-sdk
+openai          # also covers the local OpenAI-compatible endpoint (vLLM/Ollama)
+
+python-dotenv
